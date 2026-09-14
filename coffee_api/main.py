@@ -11,11 +11,8 @@ app = FastAPI()
 
 load_dotenv() ##carrega as variáveis de ambiente do arquivo .env
 MODEL = tf.keras.models.load_model(os.getenv("MODEL_PATH")) ##carrega o modelo treinado do caminho especificado na variável de ambiente MODEL_PATH
-CLASS_NAMES = ["Red_spider_mite", "Rust", "Healthy"] ##lista com os nomes das classes do modelo
+CLASS_NAMES = ["Cercospora", "Healthy", "Miner", "Phoma", "Red_spider_mite", "Rust"] ##lista com os nomes das classes do modelo
 
-@app.get("/ping")
-async def ping():
-    return "hi"
 
 ##transforma o arquivo em bytes para um array numpy/imagem
 def read_file_as_image(data) -> np.ndarray: ##data é a variavel com os bytes do arquivo lido
