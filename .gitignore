@@ -1,0 +1,16 @@
+# Ambientes virtuais
+venv/
+.venv/
+
+# Variáveis de ambiente
+.env
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Arquivos temporários do Jupyter
+.ipynb_checkpoints/
+
+##Dataset
+coffee_training/coffee_dataset/

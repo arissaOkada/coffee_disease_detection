@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+keras==3.15.0
+fastapi
+uvicorn
+python-multipart
+pillow
+matplotlib
+numpy
+python-dotenv
