@@ -19,8 +19,10 @@ armazenadas neste repositório.
 
 Datasets utilizados:
 
+Coffee Disease, de Restu Alam Bagaskara (2023)
 - https://www.kaggle.com/datasets/restualambagaskara/coffee-disease
-- ...
+Disease and pest in coffee leaves, de Alvaro Leandro Cavalcante Carneiro (2019)
+- https://www.kaggle.com/datasets/alvarole/coffee-leaves-disease
 
 Os dois datasets foram combinados para formar um único conjunto de dados.
 As imagens foram reorganizadas de acordo com suas respectivas classes,
