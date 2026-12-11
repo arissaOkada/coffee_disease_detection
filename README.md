@@ -21,6 +21,7 @@ Datasets utilizados:
 
 Coffee Disease, de Restu Alam Bagaskara (2023)
 - https://www.kaggle.com/datasets/restualambagaskara/coffee-disease
+
 Disease and pest in coffee leaves, de Alvaro Leandro Cavalcante Carneiro (2019)
 - https://www.kaggle.com/datasets/alvarole/coffee-leaves-disease
 
